@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "foodscan",
-    "slug": "foodscan",
+    "name": "Scan Buddy",
+    "slug": "scanbuddy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,22 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Scan Buddy uses the camera to scan product barcodes.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "scanbuddy",
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
